@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Deb Love 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    max-width: 400px;
+}
+
+h1 {
+    color: #ff4e8a;
+}
+
+.heart {
+    font-size: 40px;
+    animation: heartbeat 1s infinite;
+    color: #ff4b6e;
+}
+
+@keyframes heartbeat {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff4e8a;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff2e73;
+    transform: scale(1.1);
+}
+
+/* Hidden section */
+.surprise-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Left image */
+.left-img {
+    position: absolute;
+    left: -400px;
+    bottom: 20px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: 1.5s;
+}
+
+/* Right image */
+.right-img {
+    position: absolute;
+    right: -400px;
+    bottom: 20px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: 1.5s;
+}
+
+/* Animation active */
+.show .left-img {
+    left: 20px;
+}
+
+.show .right-img {
+    right: 20px;
+}
+
+/* Video center */
+.video-container {
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+iframe, video {
+    width: 500px;
+    max-width: 90vw;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<div class="heart">❤️</div>
+<h1>Happy Birthday My Deb💋</h1>
+    <p>I wish you for the best and support you always. I pray you'll be safe and have more birthdays to come. Please enjoy your day and always put a smile to your beautiful face. Take care and I love you always 💖</p>
+    <button onclick="showSurprise()">Click Me 🎁</button>
+</div>
+
+<div class="surprise-container" id="surprise">
+    <img src="2.jpg" class="left-img">
+    
+    <div class="video-container">
+        <!-- OPTION 1: YOUTUBE VIDEO -->
+        <!-- Replace YOUR_VIDEO_LINK_HERE with Local video -->
+	<video controls autoplay>
+    	   <source src="1.mp4" type="video/mp4">
+	</video>
+
+        <!-- OPTION 2: LOCAL VIDEO FILE -->
+        <!-- 
+        <video controls>
+            <source src="yourvideo.mp4" type="video/mp4">
+        </video>
+        -->
+    </div>
+
+    <img src="3.jpg" class="right-img">
+</div>
+
+<script>
+function showSurprise() {
+    document.querySelector('.card').style.display = "none";
+    const surprise = document.getElementById('surprise');
+    surprise.style.display = "flex";
+    setTimeout(() => {
+        surprise.classList.add('show');
+    }, 100);
+}
+</script>
+
+</body>
+</html>
